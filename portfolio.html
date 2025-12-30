@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+         <link rel="icon" href="image/mylogo.jpg">
+        <title>PORTFOLIO</title>
+        <!--font Awesome 6.5.1 css-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <style>
+            body {
+                background-color: #e9effb;
+                justify-content: center;/* centers horizontally */
+                align-items: center; /* centers horizontally */
+                height: 100vh;/* full viewport height */
+                padding: 0;
+                margin: 0;
+            }
+            header{
+                padding-top: auto;
+                background-size: cover;
+                width: 100%;
+                position: fixed;
+                overflow: hidden;
+                padding-bottom: 6px;
+                margin: auto;
+            }
+            .header_left{
+                line-height: 1px;
+                padding-top: 1px;
+                display:flex;
+                flex-wrap: wrap;
+                overflow: hidden;
+                height: 40px;
+                width: 100%;
+                margin: auto;
+                flex-direction: row;
+                background-color: #051f66;
+            }
+            .header_left img{
+                float: left;
+                min-height: 70%;
+                max-width: 70px;
+            }
+            .header_left h2{
+                color: rgb(249, 249, 252);
+                font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+                float: left;
+                text-align: left;
+                display: block;
+                font-weight: lighter;
+                text-shadow: 3px 1px 5px rgb(10, 10, 10);
+            }
+         .header_left h3{
+                color: #1882b4;
+                font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+                stroke-width: 3px 2px black;
+                text-align: left ;
+                font-size: 15px;
+                padding-top: 7px;
+                font-weight: lighter;
+                margin-left: 10px;
+            }
+        .header_left h4 {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-weight: lighter;
+            color: rgb(15, 214, 48);
+            padding-top: 2px;
+            text-align: left;
+            font-size: 8px;
+            float: left;
+            display: grid;
+        }
+        header{
+                padding-top: auto;
+                background-size: cover;
+                width: 100%;
+                position: fixed;
+                overflow: hidden;
+                padding-bottom: 6px;
+            }
+            .topnav {
+                background-color: rgba(15, 7, 134, 0.925);
+                padding: 3px;
+                display: flex;
+                height: 15px;
+                cursor: pointer;
+                border-bottom: 1px solid #b4cf19f5;
+                overflow:hidden;
+                justify-content: center;
+                align-content: center;
+                text-align: center;
+                align-items: center;
+                gap: 10px;
+                float: right;
+             }
+            .topnav a{
+               color: #f1f2f39d;
+               font-size: 12px;
+               font-weight: lighter ;
+               padding: 10px;
+               text-decoration: none; 
+            }
+            .topnav a:hover{
+                color: #1a8d1f;
+                background-color: #bce942;
+            }
+            .topnav .active{
+                background-color: #0e7970;
+            }
+            .below-head{
+                background-image: url(image/weboffice.jpg);
+                height: 400px;
+                margin: auto;
+            }
+            .below-head-head{
+                background: #051f665d;
+                height: 400px;
+                margin: auto;
+                
+            }
+            .below-head-head h2{
+                font-family: system-ui, -apple-system, BlinkMacSystemFont,'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+                padding:  0;
+            }
+            .below-head-head button{
+                background: rgb(185, 61, 23);
+                color: white;
+                padding: 12px 25px;
+                font-size: 20px;
+                cursor: pointer;
+                border: none;
+                border-radius: 4px;
+                width: 200px;
+            }
+            .below-head-head button:hover{
+                background-color: darkorange;
+            }
+            .portfolio {
+                text-align: center;
+                justify-content: center;
+                color: #fff;
+                padding-top: 80px;
+                overflow: hidden;
+                background-position: center;
+            }
+            .pspan{
+                font-weight: bold;
+                color: #af1313;
+            }
+            .wrapper-section{
+                padding: 30px 0;
+                width: 70%;
+                margin: auto;
+                gap: 10px;
+                display: flex;
+                flex-wrap: wrap;
+            }
+            .wrapper-container{
+                padding: 20px;
+                margin: auto;
+                background: white;
+                background-size: cover;
+                gap: 10px;
+            }
+            .wrapper-image{
+                gap: 10px;
+                 display: table-row;
+            }
+            .wrapper-image img{
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+            }
+            .wrapper-content{
+                width: 60% ;
+                display: table-row;
+            }
+            .wrapper-content button{
+                background: rgb(185, 61, 23);
+                color: white;
+                padding: 12px 25px;
+                font-size: 20px;
+                cursor: pointer;
+                border: none;
+                border-radius: 4px;
+            }
+            .wrapper-content button:hover{
+                background-color: darkorange;
+            }
+            .wrapper-content p{
+                font-size: 13px;
+                color: #050505;
+                width: 100%;
+                text-align: justify;
+            }
+            .wrapper-content{
+                color: #030303;
+                font-weight: bolder;
+                font-size: 17px;
+            }
+            #image-background{
+                background-color: #051f66de;
+                background-size: cover;
+                height: 150px;
+            }
+            .background{
+                background: #051f66;
+                background-size: cover;
+                height: 150px;
+                margin: auto;
+                color: white;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                align-content: center;
+
+            }
+            .background h2{
+                color: #be2020;
+            }
+            .background img{
+                display:flex;
+                width: 30%;
+                flex-direction: column-reverse;
+                transform: skewx(6deg);
+            }
+            
+            .portfolio-section{
+                display: flex;
+                flex-wrap: wrap;
+                gap: 20px;
+                width: 70%;
+                overflow: hidden;
+                margin-bottom: 30px;
+                margin-left: 15%; margin-right: 15%;
+                margin-bottom: 20x;
+            }
+            .portfolio-image {
+                margin-top: 20px;
+                margin: auto;
+                gap: 10px;
+                display: flex;
+                grid-template-columns: repeat(2,1fr);
+                background: #fff;
+                padding: 15px;
+                border-top-right-radius: 30px;
+                border-bottom-left-radius: 30px;
+                box-shadow: 0 3px 6px rgba(0, 0, 0, 1);
+            }
+            .image-box img {
+                width: 100%;
+                border-radius: 5px;
+            }
+            .image-box{
+                background: rgb(255, 255, 255);
+                padding: 2px ;
+                border: 1px solid #051f66;
+                border-radius: 5%;
+            }
+            .portfolio-paragraph{
+                color: #051f66;
+                font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            }
+            .portfolio-paragraph p::after{
+            content: "";
+            display: block; width: 40px; height: 3px;
+            background: #ff270a;
+            margin: 10px auto 0;
+            }
+        .end-section {
+            margin-top: 20px;
+            width: 100%;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            background-color: #051f66;
+            height: 300px;
+            margin-top: 10px;
+            padding: 20px;
+            background-image: url(image/working.jpg);
+            background-size: cover;
+        }
+        .end-box {
+            width: 70%;
+            margin: auto;
+            bottom: 20px; top: 20px;
+        }
+        .end-box p{
+            color: white;
+            text-align:justify;
+        }
+        .end-section button{
+                background: rgb(185, 61, 23);
+                color: white;
+                padding: 12px 25px;
+                font-size: 20px;
+                cursor: pointer;
+                border: none;
+                border-radius: 4px;
+            }
+            .end-section button:hover{
+                background-color: darkorange;
+            }
+            footer {
+            position:relative ;
+            padding-top: 20px;
+            background-color: #f8f8f8;
+            
+        }
+        footer .below-items{
+            display: flex;
+            flex-wrap: wrap;
+            position: relative;
+            background-color: #f8f8f8;
+            border-top: 1px #03030344 solid;
+            overflow: hidden;
+            flex-direction: row;
+            gap: 5%; padding: 20px;
+            justify-content: center;
+
+        }
+        footer .quicklink a{
+            text-decoration: none;
+            color: #0c0c0c;
+        }
+        .footer #landing-page{
+        position: relative;
+        background-color: #fff;
+        display: inline;
+        position: relative; 
+        max-width: 70%;
+        }
+        .footer_information{
+            display: flex;
+            position: relative;
+            flex-direction: column-reverse;
+            background-color: #051f66;
+            border-radius: 5px;
+            border: none;
+            justify-content: center; align-content: center;
+            background-size: cover;
+            height:130px ;
+            width: 70%; overflow: hidden ;
+            margin: auto;  margin-bottom: 5%;
+            padding: 20px 0;
+        }
+        .form_1 {
+            display: flex;
+            align-content: center;
+            text-decoration: none;
+            color: #c5c32d; padding: 10px;
+            justify-content: center; 
+        }
+        .form  .input {
+            border-radius: 5px;
+            width: 10px;
+        }
+        .footer_information .subscribe{
+               background-color: #fff;
+               width: 250px;
+               overflow: hidden;
+               display: flex;
+               padding: 7px;
+        }
+        .form_1 button {
+            border: none; background: #a0280a;
+            border-radius: 0px; padding: 10px px;
+            cursor: pointer; font-weight: bold;
+            color: #fffefd; width: auto; height: 23px;
+        }
+        .form_1 button:hover{
+            background: #86a10f;
+            color: #fafafd;
+        }
+        .footer h3{
+            color: rgb(48, 5, 128); text-transform:capitalize;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-weight: lighter;
+            text-align: center;
+        }
+        .wrapper .icon{
+            align-items: center; justify-content: center;
+            position: relative;
+            display: inline-flex;
+            flex-wrap: wrap;
+            flex-direction: column;
+            align-content: center;
+            background-color: #1b1b7e;
+            padding : 5px;
+            font-size: 20px;
+            width: 20px;
+            text-decoration: none;
+            margin: 3px 2px;
+            border-radius: 50%;
+            stroke: rgb(35, 6, 139);
+            margin: 10px;
+            height:20px;
+            color: rgb(242, 245, 242) ;
+            box-shadow: 0 10px 10px rgba(0, 0, 0, 1);
+            cursor: pointer;
+            transition: all 0.2s cubic-bezier(0.68, -055, 0.266, 1.55);
+
+        }
+        .wrapper .tooltip{
+            position: absolute;
+            top: 0;
+            line-height: 1.5;
+            font-size: 12px;
+            color: #1648d3;
+            background-color: #ffff;
+            padding: 5px 8px;
+            border-radius: 5px;
+            box-shadow: 0 10px 10px rgba(0, 0, 0, 1);
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s cubic-bezier(0.68,-0.55,0.265,1.55);
+
+        }
+        .wrapper .tooltip::before{
+            position: absolute;
+            content: "";
+            height: 8px;
+            width: 8px;
+            background-color: #ffffff;
+            bottom: -3px;
+            left: 50px;
+            transform: translate(-50)rotate(45deg);
+            transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 155);
+
+        }
+        .wrapper .icon:hover .tooltip{
+            top: -45px;
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+        .wrapper .icon:hover span,
+        .wrapper .icon:hover .tooltip{
+            text-shadow: 0px -1px 0px rgba(0, 0, 0, 1);
+        }
+        .wrapper .facebook:hover,
+        .wrapper .facebook:hover .tooltip,
+        .wrapper .facebook:hover .tooltip::before{
+            background-color: #3b5999;
+            color: #f9fbff;
+        }
+        .wrapper .twitter:hover,
+        .wrapper .twitter:hover .tooltip,
+        .wrapper .twitter:hover .tooltip::before{
+            background-color: #46c1f6;
+            color: #ffff;
+        }
+        .wrapper .instagram:hover,
+        .wrapper .instagram:hover .tooltip,
+        .wrapper .instagram:hover .tooltip::before{
+            background-color: #e1306c;
+            color: #ffff;
+        }
+        .wrapper .github:hover,
+        .wrapper .github:hover .tooltip,
+        .wrapper .github:hover .tooltip::before{
+            background-color: #3333;
+            color: #ffff;
+        }
+        footer .contact-us button{
+            background-color: #c21f1f;
+            color: #ffff;
+            height: 40px;
+            width: 130px;
+            border: 2px solid #051f66;
+        }
+        footer .contact-us button:hover{
+            background-color: #8cb62c;
+            color: #fff;
+        }
+        .copyright{
+            background-color: #051f66;
+            height: 60px;
+            justify-content: center;
+            text-align: center;
+            align-content: center;
+            color: #fff;
+        }
+    </style>
+    </head>
+    <body>
+         <header>
+            <div class="topnav">
+                        <a href="index.html">Home</a>
+                        <a href="services.html">Services</a>
+                        <a class="active"href="portfolio.html">Portfolio</a>
+                        <a href="about.html">About</a>
+                        <a href="contact.html">Contact Us</a>
+             </div>
+            <div class="header_left">
+                <img src="image/mylogo.png" alt="logo">
+        <h2>AL-QISD</h2>
+        <h3>Graphics and Tech Solutions</h3> <br>
+             
+            </div>
+            </header>
+            <div class="below-head">
+                <div class="below-head-head">
+                  <div class="portfolio">
+                  <h2>Our Portfolio</h2>
+                  <p>Digital Grow With</p>
+                  <h2>Al-qisd Graphics</h2>
+                  <button onclick="window.location.href='about.html'"> Discover Team</button>
+                </div> 
+                </div>
+                <section class="wrapper-section">
+                    <div class="wrapper-container">
+                    <div class="wrapper-image">
+                        <img src="image/weboffice2.jpg" alt="">
+                    </div>
+                <div class="wrapper-content">
+                        <h1>Discover Our Team Of <br>Web and Graphics Design Experts</h1>
+                        <p>Our dedicated team work deligently do provide quality and long lasting services for better growing digital design brand dedicated to delivering visually appealing
+        and effective solutions for businesses.<br> Our team are ready to take action on your graphics design services, branding, Web design, Digital content, and promotional materials. <br>
+        Our Goal is to combine creativity, innovaton, and technical skills to produce designs that represent your brand perfectly. 
+        and help you grow.</p>
+        <button onclick="window.location.href='alqisd.html'"> Discover Team</button>
+                        </div>
+                    </div>
+                </section>
+                <div class="image-background">
+                <div class="background">
+                    <h2>Why Choose Us</h2>
+                    <p>Quality product, Affordability, On time Delivery, and Reliable services</p>
+                </div>
+                 </div>
+            <section class="portfolio-section">
+               <div class="portfolio-image">
+                <div class="portfolio-paragraph">
+            <p>Our Portfolio</p>
+                </div>
+                  <div class="image-box">
+                    <img src="image/portfolio.jpg" alt="">
+                    <h3>Web Design</h3>
+                  </div> 
+                  <div class="image-box">
+                    <img src="image/portfolio (3).jpg" alt="">
+                    <h3>Flyer Design</h3>
+                  </div>
+                     <div class="image-box">
+                  <img src="image/portfolio (2).jpg" alt="">
+                  <h3>Flayer Design</h3>
+                  </div>
+               </div> 
+            </section>
+            
+            <section class="end-section">
+                <div class="end-box">
+                    <p><span class="pspan">Al-qisd Graphics and Tech Solutions</span> is a growing digital design brand dedicated to delivering visually appealing
+        and effective solutions for businesses.  We specialize in graphics design, branding, Web design, Digital content, and promotional materials. <br>
+        Our Goal is to combine creativity, innovaton, and technical skills to produce designs that represent your brand perfectly 
+        and help you grow. At Al-qisd Graphics, we believe that great design should be both beautiful and meaninful.</p>
+         </p>
+                    <button onclick="window.location.href='about.html'"> Discover More</button>
+                </div>
+            </section>
+
+            <footer>
+            
+            <div class="landing-page">
+            <div class="footer_information">
+                <div class="form_1">
+                <form action="">
+        <h3>Subscribe to Our Newsletter</h3>
+        <div class="Subscribe">
+         <input type="email" name="email" id="email" value="input your email"style="text-decoration:none">
+         <button class="button-1">SUBMIT</button>
+    </form>
+    </div>
+    </div>
+            </div>
+            <div class="below-items">
+            <div class="wrapper">
+                <h3>Al-qisdGraphics & Tech</h3>
+                <p>Transforming businesses <br>with design solutions since 2021,<br> we help companies get their services <br> without stress</p>
+                    <a href="#"class="icon facebook">
+                        <div class="tooltip">facebook</div>
+                        <span><i class="fab fa-facebook-f"></i></span></a>
+                    <a href="#"class="icon twitter">
+                        <div class="tooltip">Twitter</div>
+                        <span><i class="fab fa-twitter"></i></span></a>
+                    <a href="#"class="icon instagram">
+                        <div class="tooltip">instagram</div>
+                    <span><i class="fab fa-instagram"></i></span></a>
+                    <a href="#"class="icon github">
+                        <div class="tooltip">Github</div>
+                        <span><i class="fab fa-github"></i></span></a>
+            </div>
+            <div class="quicklink">
+                <h3>Quick Link</h3>
+                <a href="about.html">About Us</a> <br>
+                <a href="services.html">Our Services</a><br>
+                <a href="portfolio.html">portfolio</a><br>
+                <a href="contact.html">Our Team</a>
+            </div>
+            <div class="footer-services">
+       <h3>services</h3>
+       <p>Webdesign <br> Graphics Design <br> Logo Design <br>Organisation website  <br> Invitation card</p>
+        </div>
+        <div class="contact-us">
+            <h3>Contact Us</h3>
+            <button onclick="window.location.href='contact.html'">GET IN TOUCH</button>
+        </div>        
+    </div>
+            <div class="Copyright" style="background: #051f66;color: white; justify-content: center;text-align: center;height: 50px;align-content: center;">
+            <h5>Copyright &copy; 2025, Alqisd Tech; All right reserve</h5>
+            </div>
+        </footer>
+    </body>
+</html>
